@@ -19,3 +19,17 @@ Notas:
 ### 2º: [Montar el PDF](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Montar-el-PDF)
 
 ### 3º: [Subirlo a la web de copistería soriano para hacer el pedido.](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Subida-a-la-web-de-la-copisteria)
+
+Precios (18-05-25)
+| Nº Cartas | €     | +€ que el anterior  |
+|-----------|-------|---------------------|
+|       108 | 27.42 |                     |
+|       216 | 33.40 |                5,98 |
+|       324 | 39.99 |                6,59 |
+|       432 | 46.58 |                6,59 |
+|       540 | 53.18 |                6,60 |
+|       648 | 59.77 |                6,59 |
+|       756 | 61.39 |                1,62 |
+|       864 | 67.27 |                5,88 |
+|       972 | 73.16 |                5,89 |
+|      1080 | 79.04 |                5,88 |
