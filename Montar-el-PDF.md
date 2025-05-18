@@ -30,7 +30,7 @@ Aquí vamos a aprender a crear el PDF, todo sencillisimo.
 
 ![image](https://github.com/user-attachments/assets/fb2d45ef-36f0-4365-ac15-4cca26ef7171)
 
-- Revisar si el PDF que genera es correcto, si es correcto le podrás dar a "Exportar" y generará un PDF de mayor calidad
+- Revisar si el PDF que genera es correcto, si es correcto le podrás dar a "Crear" y generará un PDF de mayor calidad
 
 ![image](https://github.com/user-attachments/assets/b3c2d384-eb61-4f40-910d-fd5f278f611f)
 
