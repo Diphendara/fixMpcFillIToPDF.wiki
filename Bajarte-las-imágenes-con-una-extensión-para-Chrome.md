@@ -20,7 +20,7 @@
 ***
 IMPORTANTE
 ### Puede que no se descarguen TODAS las imágenes si alguna carta tiene más de una copia con la misma foto, por ejemplo en mi caso solo me descarga una copia de cada tierra básica.
-### Tampoco descarga las partes de atrás de las cartas con 2 caras, esto en este tutorial se va a gestionar de otra manera ya que es bastante
+### Tampoco descarga las partes de atrás de las cartas con 2 caras, esto en este tutorial se va a gestionar de otra manera.
 
 ***
 
