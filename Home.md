@@ -8,6 +8,8 @@ Notas:
 - Se va a necesitar un PC, con un navegador al que puedas acceder a la consola, yo utilizo Chrome.
 - Este tuto no está patrocinado por ninguna web, ni por la propia copistería ni nada parecido.
 - Este tuto es únicamente para imprimir proxys, sirve para cualquier tipo de carta, pero va a estar enfocado en las cartas de Magic
+- En cada página caben 9 cartas así que para optimizar la impresión hay que intentar pedir múltiplos de 9
+- Se puede imprimir por detrás pero habría que ir una a una y es tedioso, así que yo prefiero solo imprimir la parte delantera de la carta y luego meterla en una perfect fit y la parte de atrás me la imprimo yo en casa a color.
 
 ### 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
   1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome)
