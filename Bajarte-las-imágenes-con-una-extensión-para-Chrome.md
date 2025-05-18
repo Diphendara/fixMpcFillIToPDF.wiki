@@ -9,7 +9,7 @@
 > Para este ejemplo utilizaré uno de los últimos mazos que se han anunciado de la expansión de FF, concretamente el de [Tidus, Yuna's Guardian](https://moxfield.com/decks/lrrdWuKxM0KM9uE9-x4LJw).
 
 ### 3º paso:
-- Selecionar la extension y poner `https://assets.moxfield.net/cards/` en la sección de filtro, seleccionar todas las imagen y si quieres añadir una nombre de una carpeta, lo recomiendo o se guardaran por defecto todas en "Descargas" y puede ser confuso luego, así lo tendrás todo organizado, en este caso yo he puesto "Deck Tidus"
+- Seleccionar la extension y poner `https://assets.moxfield.net/cards/` en la sección de filtro, seleccionar todas las imagen y si quieres añadir una nombre de una carpeta, lo recomiendo o se guardarán por defecto todas en "Descargas" y puede ser confuso luego, así lo tendrás todo organizado, en este caso yo he puesto "Deck Tidus"
 
 ![image](https://github.com/user-attachments/assets/a470d900-a25c-4aec-ae69-f4084d85e3a8)
 
