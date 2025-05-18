@@ -33,3 +33,5 @@ Tampoco descarga las partes de atrás de las cartas con 2 caras, esto en este tu
 - Revisar que están todas las cartas. Si, es un paso tedioso pero es lo que hay que hacer para asegurarnos de que todo ha salido correctamente
 
 
+Una vez estés contento con el resultado ya podrás pasar al próximo paso, [montar el PDF.](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Montar-el-PDF)
+
