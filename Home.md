@@ -11,8 +11,7 @@ Notas:
 
 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
     1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome)
-    2. Utilizar la consola y un pequeño script de JS y JDownloader
-    3. MPCFill y ajustar las imágenes
+    2. MPCFill y ajustar las imágenes (nociones básicas de programación, habrá que instalar Python)
 
 2º: Montar el PDF
 3º: Subirlo a la web de copistería soriano para hacer el pedido. 
