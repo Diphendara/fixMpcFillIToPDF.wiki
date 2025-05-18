@@ -54,5 +54,16 @@ CONTRAS:
 - Ese comando puede tardar dependiendo la cantidad de cartas, cuando acabe tendrás la carpeta "imagenes_recortadas" creada con dichas imágenes recortadas por los bordes extras.
 
 ### 8º paso:
+- Separar las imágenes que corresponden a las parte de atrás de las cartas que tienen parte de atrás diferente a lo normal
 - Revisar que las imágenes se han recortado bien ya que aunque los que se encargan de MPCFill le pide a los que suben las imágenes que les pongan el borde a veces hay quien no lo hace y puede que al recortar los 96 pixeles haya recortado alguna carta de más.
 - Si alguna carta se ha recortado mal puedes volver a intentarlo con otra imagen o simplemente ir a scryfall y guardarte el arte que tengan por allí y ya.
+
+### Ejemplo
+Antes
+
+![image](https://github.com/user-attachments/assets/f3dd8d6e-a9e5-43dd-b50f-f1b59084e3fc)
+
+Después
+
+![image](https://github.com/user-attachments/assets/932d0b7c-1f59-40a9-943c-c067116c1ad5)
+ 
