@@ -32,10 +32,10 @@ CONTRAS:
 - Descargar todas las imágenes dándole a "Download" y luego a "Card Images", puede que el navegador te pida permiso ya que se van a descargar muchas imágenes de golpe.
 
 ***
-IMPORTANTE
-### Podrás notar que todas las imágenes tienen, o deberían, tener un borde exageradamente grande, ese lo eliminaremos en los siguientes pasos.
-### Puede que no se descarguen TODAS las imágenes si alguna carta tiene más de una copia con la misma foto, por ejemplo en mi caso solo me descarga una copia de cada tierra básica.
-### También se descarga las partes de atrás de las cartas con 2 caras Y la parte de atrás de las cartas normales, recomiendo identificarlas cuando se hayan descargado todas y separarlas en una carpeta a parte.
+### IMPORTANTE
+- Podrás notar que todas las imágenes tienen, o deberían, tener un borde exageradamente grande, ese lo eliminaremos en los siguientes pasos.
+- Puede que no se descarguen TODAS las imágenes si alguna carta tiene más de una copia con la misma foto, por ejemplo en mi caso solo me descarga una copia de cada tierra básica.
+- También se descarga las partes de atrás de las cartas con 2 caras Y la parte de atrás de las cartas normales, recomiendo identificarlas cuando se hayan descargado todas y separarlas en una carpeta a parte.
 ***
 
 ### 6º paso:
