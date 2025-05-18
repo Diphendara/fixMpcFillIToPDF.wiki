@@ -15,4 +15,4 @@ Notas:
 
 ### 2º: [Montar el PDF](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Montar-el-PDF)
 
-### 3º: Subirlo a la web de copistería soriano para hacer el pedido. 
+### 3º: [Subirlo a la web de copistería soriano para hacer el pedido.](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Subida-a-la-web-de-la-copisteria)
