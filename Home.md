@@ -10,7 +10,7 @@ Notas:
 - Este tuto es únicamente para imprimir proxys, sirve para cualquier tipo de carta, pero va a estar enfocado en las cartas de Magic
 
 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
-    1. Bajarte las imágenes con una extensión para Chrome
+    1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome)
     2. Utilizar la consola y un pequeño script de JS y JDownloader
     3. MPCFill y ajustar las imágenes
 
