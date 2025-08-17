@@ -13,7 +13,7 @@ Notas:
 - El gramaje del papel es de 300, el original de magic es entre 320 y 330 pero ese papel no lo tienen y el siguiente es el 350 y se nota mucho el gramaje en comparación, con funda normal ni se nota la diferencia.
 
 ### 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
-  1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome), estás no salen en buena calidad, acaban saliendo un poco pixeladas pero para salir del paso está bien, recomiendo la 2a forma mejor
+  1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome), estás no salen en calidad HD, acaban saliendo un poco pixeladas pero para salir del paso está bien, recomiendo la 2a forma mejor
   2. [MPCFill y ajustar las imágenes](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-de-MPCFill-y-ajustarlas) (nociones básicas de programación, habrá que instalar Python)
 
 ### 2º: [Montar el PDF](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Montar-el-PDF)
