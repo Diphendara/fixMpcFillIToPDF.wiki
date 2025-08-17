@@ -10,7 +10,7 @@ Dejo el texto de la descripción aquí para copiar-pegar
 
 > ¡Buenas!
 
-> Me han recomendado esta copistería para imprimir cartas, Cristian me ha dicho que pregunte por Maria que ella es la que se encargó anteriormente de sus pedidos y sabe de que va este tipo de pedido.
+> Me han recomendado esta copistería para imprimir cartas, me ha dicho que pregunte por Maria que ella es la que se encargó anteriormente de sus pedidos y sabe de que va este tipo de pedido.
 
 > ¡Muchas gracias!
 
