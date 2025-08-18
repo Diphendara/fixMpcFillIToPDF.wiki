@@ -44,11 +44,11 @@ CONTRAS:
 > Con el ejemplo, MPCFill me descarga 95 imágenes, 94 cartas y la parte de atrás de las cartas, no hay ninguna que se de la vuelta en el precon, yo borraré de la carpeta la imagen de la portada y copiaré 2 veces más un Bosque, una Isla y una Llanura para tener en total 100 cartas.
 
 ### 7º paso, a recortar las imágenes:
-- Clonar este proyecto a tu ordenador
+- Clonar este proyecto a tu ordenador 
 - Copiar TODAS las imagen a la carpeta "imagenes_originales", borrar el "sol ring" de ejemplo
 - Se puede editar la cantidad de pixeles que se recortarán desde el código, por defecto está a 96 porque es lo que me ha ido bien a mi.
 - Abrir una terminal, moverse hasta la raíz del proyecto
-    - Voy a suponer que tienes instalado Python
+    - Voy a suponer que tienes instalado Python, si no tienes [el tutorial aquí.](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Instalar-Python-en-Windows)
     - Instalar la librería "pillow" con `pip install pillow` 
     - Lanzar el comando `py .\cutBorders.py` 
 - Ese comando puede tardar dependiendo la cantidad de cartas, cuando acabe tendrás la carpeta "imagenes_recortadas" creada con dichas imágenes recortadas por los bordes extras.
