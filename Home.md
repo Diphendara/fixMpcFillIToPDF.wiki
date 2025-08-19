@@ -14,7 +14,7 @@ Notas:
 
 # Pequeño video donde se ve la calidad
 
-[Es un drive porque no cabe en esta wiki](https://drive.google.com/file/d/1xcQL3sxp6l4g3g_BhwY5tkgeA2IfZYts/view?usp=sharing) 
+Seleccionar la calidad 1080 en el reproductor -> [Es un drive porque no cabe en esta wiki](https://drive.google.com/file/d/1xcQL3sxp6l4g3g_BhwY5tkgeA2IfZYts/view?usp=sharing) 
 
 # Tutorial
 ### 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
