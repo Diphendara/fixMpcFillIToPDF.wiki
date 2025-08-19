@@ -12,6 +12,8 @@ Notas:
 - Se puede imprimir por detrás pero habría que ir una a una y es tedioso, así que yo prefiero solo imprimir la parte delantera de la carta y luego meterla en una perfect fit y la parte de atrás me la imprimo yo en casa a color.
 - El gramaje del papel es de 300, el original de magic es entre 320 y 330 pero ese papel no lo tienen y el siguiente es el 350 y se nota mucho el gramaje en comparación, con funda normal ni se nota la diferencia.
 
+Pequeño video donde se ve la calidad -> [Es un drive porque no cabe en esta wiki](https://drive.google.com/file/d/1xcQL3sxp6l4g3g_BhwY5tkgeA2IfZYts/view?usp=sharing) 
+
 ### 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
   1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome), estás no salen en calidad HD, acaban saliendo un poco pixeladas pero para salir del paso está bien, recomiendo la 2a forma mejor
   2. [MPCFill y ajustar las imágenes](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-de-MPCFill-y-ajustarlas) (nociones básicas de programación, habrá que instalar Python)
