@@ -48,10 +48,8 @@ CONTRAS:
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ef4417c1-6ee6-45e5-9d2a-887c59fa2518" />
 
 - Copiar TODAS las imagen a la carpeta "imagenes_originales", borrar el "sol ring" de ejemplo
-- Se puede editar la cantidad de pixeles que se recortarán desde el código, por defecto está a 96 porque es lo que me ha ido bien a mi.
 - Abrir una terminal, moverse hasta la raíz del proyecto
     - Voy a suponer que tienes instalado Python, si no tienes [el tutorial aquí.](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Instalar-Python-en-Windows)
-    - Instalar la librería "pillow" con `pip install pillow` 
     - Darle doble click al archivho `cutBorders.py` o lanzar el comando `py .\cutBorders.py` desde la carpeta donde este ese archivo con una terminal
 - Ese comando puede tardar dependiendo la cantidad de cartas, cuando acabe tendrás la carpeta "imagenes_recortadas" creada con dichas imágenes recortadas por los bordes extras.
 
