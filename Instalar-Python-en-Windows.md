@@ -173,5 +173,9 @@ La terminal es un programa donde puedes escribir comandos para que el ordenador 
    * Si se instala correctamente, significa que Pip funciona.
 
 ---
+## 8. Lanzar comando para instalar Pillow
+```cmd 
+pip install pillow
+```
 
 ✅ **¡Listo!** Ahora tienes Python y Pip funcionando en Windows, y puedes empezar a programar incluso si nunca antes habías usado la terminal.
