@@ -1,4 +1,4 @@
-¡Procedamos a bajarnos las imágenes de un deck!
+¡Procedamos a bajarnos las imágenes de un deck! (estas tendrán mucha menos calidad que si usas el método de MPCFill)
 
 ### 1º paso:
 - Instalarte una extensión que te deje descargarte las imágenes de una web, vamos a utilizar "[Image Downloader](https://chromewebstore.google.com/detail/image-downloader/cnpniohnfphhjihaiiggeabnkjhpaldj)" y es de la que pondré ejemplos.
