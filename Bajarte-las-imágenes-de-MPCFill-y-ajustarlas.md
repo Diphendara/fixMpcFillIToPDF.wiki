@@ -34,8 +34,9 @@ CONTRAS:
 ***
 ### IMPORTANTE
 - Podrás notar que todas las imágenes tienen, o deberían, tener un borde exageradamente grande, ese lo eliminaremos en los siguientes pasos.
-- Puede que no se descarguen TODAS las imágenes si alguna carta tiene más de una copia con la misma foto, por ejemplo en mi caso solo me descarga una copia de cada tierra básica.
-- También se descarga las partes de atrás de las cartas con 2 caras Y la parte de atrás de las cartas normales, recomiendo identificarlas cuando se hayan descargado todas y separarlas en una carpeta a parte.
+- Puede que no se descarguen TODAS las imágenes **si alguna carta tiene más de una copia con la misma foto, por ejemplo en mi caso solo me descarga una copia de cada tierra básica**, en este caso simplemente la copias varias veces en la carpeta que hayas preparado para las imágenes y ya.
+- También se descarga las **partes de atrás de las cartas con 2 caras** Y la parte de atrás de las cartas normales, recomiendo identificarlas cuando se hayan descargado todas y separarlas en una carpeta a parte.
+- Yo recomiendo imprimir solo la parte que vas a utilizar más de la carta si es de 2 caras, imprimirte en hoja normal la otra parte y poner la carta buena y el papel en una funda perfect fit y luego dentro de otra funda.
 ***
 
 ### 6º paso:
