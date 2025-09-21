@@ -12,23 +12,35 @@ Aquí vamos a aprender a crear el PDF, todo sencillisimo.
 ![image](https://github.com/user-attachments/assets/9f40e354-7c43-49ce-b5af-197f86d786dc)
 
 ### 3º paso
-- En la pestaña "Acciones" apretar el icono "Imagen" y seleccionar todas las imágenes
+Seleccionar con el botón "Disposición" que vas a querer "Traseras diferentes"
+<img width="1105" height="695" alt="image" src="https://github.com/user-attachments/assets/f9cf354e-8611-439d-a904-b2259d92c213" />
 
-![image](https://github.com/user-attachments/assets/700f1a1c-d99b-45d8-8cfd-cb564fbb8a67)
-
-- Quedará algo así
-
-![image](https://github.com/user-attachments/assets/0b5574d3-2022-4c8a-a4d4-540e6283ce31)
 
 ### 4º paso
-- Añadir la parte trasera, [recomiendo esta](https://imgur.com/vnKvfYS)
+- En la pestaña "Acciones" apretar el icono "Imagen" y seleccionar "N Frontales 1 Trasera"
 
-![image](https://github.com/user-attachments/assets/83d1480f-6860-41b0-8a93-60ef6fae7329)
+<img width="1166" height="713" alt="image" src="https://github.com/user-attachments/assets/073251b2-9d68-4581-bb91-e7f460ef82b8" />
+
+El 1º selector será para **las partes delanteras**
+
+El 2º selector será para **las partes traseras**, aquí seleccionamos la que estará en **la mayoría** de cartas.
+
+Quedará algo como esto, pero dependiendo de las cartas que metas claro. 
+
+<img width="497" height="370" alt="image" src="https://github.com/user-attachments/assets/eecace69-6740-4ca0-bf21-5fe8f933eab3" />
 
 ### 5º paso
+Cambiar las **partes de atrás** de las cartas que tengan 2 caras, simplemente darle click derecho a la parte de atrás y seleccionar una nueva
+
+<img width="412" height="311" alt="image" src="https://github.com/user-attachments/assets/aa1ed455-e8ac-4fe5-90f1-1e1425bd3090" />
+
+<img width="492" height="341" alt="image" src="https://github.com/user-attachments/assets/d2c896eb-8968-478a-b64d-dc73a9364edd" />
+
+### 6º paso
 - Darle click en previsualizar, 
 
-![image](https://github.com/user-attachments/assets/fb2d45ef-36f0-4365-ac15-4cca26ef7171)
+![image](https://github.com/user-attachments/assets/885f5244-9967-426b-8592-c9c76504a7ef)
+
 
 - Revisar si el PDF que genera es correcto, si es correcto le podrás dar a "Crear" y generará un PDF de mayor calidad
 
