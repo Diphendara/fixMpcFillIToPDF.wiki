@@ -9,7 +9,7 @@ Notas:
 - Este tuto no está patrocinado por ninguna web, ni por la propia copistería ni nada parecido.
 - Este tuto es únicamente para imprimir proxys, sirve para cualquier tipo de carta, pero va a estar enfocado en las cartas de Magic
 - En cada página caben 9 cartas así que para optimizar la impresión hay que intentar pedir múltiplos de 9
-- Se puede imprimir por detrás pero habría que ir una a una y es tedioso, así que yo prefiero solo imprimir la parte delantera de la carta y luego meterla en una perfect fit y la parte de atrás me la imprimo yo en casa a color.
+- Ya se puede imprimir fácilmente por delante y por detrás sin tener que ir una a una :D ~~Se puede imprimir por detrás pero habría que ir una a una y es tedioso, así que yo prefiero solo imprimir la parte delantera de la carta y luego meterla en una perfect fit y la parte de atrás me la imprimo yo en casa a color.~~
 - El gramaje del papel es de 300, el original de magic es entre 320 y 330 pero ese papel no lo tienen y el siguiente es el 350 y se nota mucho el gramaje en comparación, con funda normal ni se nota la diferencia.
 
 # Pequeño video donde se ve la calidad
