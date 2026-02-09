@@ -16,4 +16,5 @@ Dejo el texto de la descripción aquí para copiar-pegar
 
 ![image](https://github.com/user-attachments/assets/81d606b9-f69e-45fc-a1f9-fa1e37174e22)
 
-![image](https://github.com/user-attachments/assets/280441dc-3c20-4d69-aa17-ef8f1e6ef18b)
+<img width="769" height="542" alt="image" src="https://github.com/user-attachments/assets/253f863b-a691-413d-8f51-b72bd8fe7a2b" />
+
