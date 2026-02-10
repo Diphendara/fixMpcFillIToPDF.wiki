@@ -17,9 +17,8 @@ Notas:
 Seleccionar la calidad 1080 en el reproductor -> [Es un drive porque no cabe en esta wiki](https://drive.google.com/file/d/1xcQL3sxp6l4g3g_BhwY5tkgeA2IfZYts/view?usp=sharing) 
 
 # Tutorial
-### 1. Obtener las imágenes (ordenado de más fácil a más difícil) 
-  1. [Bajarte las imágenes con una extensión para Chrome](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-con-una-extensi%C3%B3n-para-Chrome), estás no salen en calidad HD, acaban saliendo un poco pixeladas pero para salir del paso está bien, recomiendo la 2a forma mejor
-  2. [MPCFill y ajustar las imágenes](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-de-MPCFill-y-ajustarlas) (nociones básicas de programación, habrá que instalar Python)
+### 1. Obtener las imágenes 
+  1. [MPCFill y ajustar las imágenes](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Bajarte-las-im%C3%A1genes-de-MPCFill-y-ajustarlas) (nociones básicas de programación, habrá que instalar Python)
 
 ### 2º: [Montar el PDF](https://github.com/Diphendara/fixMpcFillIToPDF/wiki/Montar-el-PDF)
 
