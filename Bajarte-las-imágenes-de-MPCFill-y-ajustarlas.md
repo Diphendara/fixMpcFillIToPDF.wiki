@@ -45,6 +45,9 @@ CONTRAS:
 > Con el ejemplo, MPCFill me descarga 95 imágenes, 94 cartas y la parte de atrás de las cartas, no hay ninguna que se de la vuelta en el precon, yo borraré de la carpeta la imagen de la portada y copiaré 2 veces más un Bosque, una Isla y una Llanura para tener en total 100 cartas.
 
 ### 7º paso, a recortar las imágenes:
+
+TAMBÍEN PUEDES AHORRARTE ESTE PASO Y UTILIZAR ESTA WEB PARA CORTARLAS, aunque no será tan rapido -> https://diphendara.github.io/#proxys
+
 - Clonar este proyecto a tu ordenador y descomprimirlo en una carpeta a placer, usaremos esa carpeta para hacer el recorte
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ef4417c1-6ee6-45e5-9d2a-887c59fa2518" />
 
